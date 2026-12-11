@@ -1,0 +1,17 @@
+# Build output
+build/
+out/
+
+# Personal CMake settings
+CMakeUserPresets.json
+
+# Visual Studio / VS Code local files
+.vs/
+.vscode/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
