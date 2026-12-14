@@ -2,7 +2,7 @@
 #include <SDL3/SDL.h>
 
 int main() {
-    std::cout << "aleik";
+    std::cout << "aleikkeke";
 
     return 0;
 }
